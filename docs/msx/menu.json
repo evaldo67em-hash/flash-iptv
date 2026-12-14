@@ -1,19 +1,27 @@
 {
-  "type": "list",
   "headline": "Flash IPTV",
-  "template": {
-    "type": "separate",
-    "layout": "0,0,6,3",
-    "color": "msx-glass",
-    "title": "Flash IPTV",
-    "titleFooter": "flashiptvapp.com.br"
-  },
-  "items": [
+  "menu": [
     {
-      "title": "Abrir Flash IPTV",
-      "titleFooter": "Player sem conteúdo. Use a lista do seu provedor.",
-      "image": "https://flashiptvapp.com.br/icon-192.png",
-      "action": "link:https://flashiptvapp.com.br/web/"
+      "icon": "msx-white:play-circle-filled",
+      "label": "Flash IPTV",
+      "data": {
+        "type": "pages",
+        "headline": "Flash IPTV",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,3,3",
+          "color": "msx-glass",
+          "titleFooter": "flashiptvapp.com.br"
+        },
+        "items": [
+          {
+            "title": "Abrir Flash IPTV",
+            "titleFooter": "Player sem conteudo. Use a lista do seu provedor.",
+            "image": "https://flashiptvapp.com.br/icon-192.png",
+            "action": "link:https://flashiptvapp.com.br/web/"
+          }
+        ]
+      }
     }
   ]
 }
