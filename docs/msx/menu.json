@@ -19,6 +19,12 @@
             "titleFooter": "Player sem conteudo. Use a lista do seu provedor.",
             "image": "https://flashiptvapp.com.br/icon-192.png",
             "action": "link:http://flashiptvapp.com.br/web/"
+          },
+          {
+            "title": "Diagnostico",
+            "titleFooter": "Mostra se a pagina abriu em http ou https",
+            "image": "https://flashiptvapp.com.br/icon-192.png",
+            "action": "link:http://flashiptvapp.com.br/web/diag.html"
           }
         ]
       }
