@@ -18,7 +18,7 @@
             "title": "Abrir Flash IPTV",
             "titleFooter": "Player sem conteudo. Use a lista do seu provedor.",
             "image": "https://flashiptvapp.com.br/icon-192.png",
-            "action": "link:http://flashiptvapp.com.br/web/"
+            "action": "link:http://flashiptvapp.com.br/web/?v=6"
           },
           {
             "title": "Diagnostico",
